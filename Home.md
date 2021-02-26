@@ -3,11 +3,11 @@
 ## Договорённости:
 - Работа ведётся по [GitHub flow][];
 - Репозиторий публичный
-- Стек технологий:
-  - CSS Framework: Material ui vs Bootstrap
-  - CSS vs SCSS
-  - JavaScript vs TypeScript
-  - Webpack vs CRA
+- Стек технологий (голосвание в discrod):
+  - CSS Framework: **[Material ui][]** vs ~[Bootstrap][]~
+  - **[SCSS][]** vs ~CSS~
+  - **[TypeScript][]** vs ~JavaScript~
+  - **[Webpack][]** ( 3 vs 1 ) ~CRA~
 
 ## Responsibilities
 
@@ -47,4 +47,9 @@
   - проведение встреч для уточнения требований и поставленных перед командой задач;
 
 [github flow]: https://guides.github.com/introduction/flow/
+[material ui]: https://discord.com/channels/814128888699027516/814128888699027520/814604598584672306
+[bootstrap]: https://discord.com/channels/814128888699027516/814128888699027520/814604644940251147
+[scss]: https://discord.com/channels/814128888699027516/814128888699027520/814604660425228369
+[typescript]: https://discord.com/channels/814128888699027516/814128888699027520/814604571837333506
+[webpack]: https://discord.com/channels/814128888699027516/814128888699027520/814605062538133514
 [курсовой проект]: https://docs.rs.school/#/final-task?id=%D0%9E%D1%80%D0%B3%D0%B0%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F-%D0%BA%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%BD%D0%BE%D0%B9-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B
